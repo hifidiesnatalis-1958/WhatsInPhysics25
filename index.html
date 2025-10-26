@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1565C0" />
+  <title>WIP — What's In Physics</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="linktree-container">
+    <!-- HEADER -->
+    <header class="linktree-header">
+      <img src="Image/What’s In Physics.png" alt="WIP — What's In Physics" class="logo-single" />
+      <h1 class="linktree-title">WIP What’s In Physics</h1>
+      <p class="linktree-subtitle">Pusat tautan Instagram & Spotify</p>
+    </header>
+
+    <!-- LINKS -->
+    <main class="linktree-links">
+      <a href="#" id="instagramLink" class="social-link instagram" aria-label="Buka daftar postingan Instagram">
+        <i class="fab fa-instagram" aria-hidden="true"></i><span>Instagram</span>
+      </a>
+
+      <!-- Spotify: sama dengan file Dies Natalis -->
+      <a href="https://open.spotify.com/show/7to8MijjuQVVpEIhDw6wJ3"
+         class="social-link spotify" target="_blank" rel="noopener" aria-label="Buka Spotify">
+        <i class="fab fa-spotify" aria-hidden="true"></i><span>Spotify</span>
+      </a>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="linktree-footer">
+      <p>&copy; 2025 WIP — What’s In Physics • HIFI UNPAD</p>
+    </footer>
+  </div>
+
+  <!-- MODAL INSTAGRAM -->
+  <div id="instagramModal" class="modal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Pilih Postingan Instagram</h2>
+        <button class="close-modal" aria-label="Tutup modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="ig-search">
+          <i class="fas fa-magnifying-glass"></i>
+          <input id="igSearch" type="search" placeholder="Cari judul/tag…" autocomplete="off" />
+        </div>
+
+        <!-- Grid card IG seragam -->
+        <div id="igList" class="content-grid" role="list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
